@@ -44,6 +44,12 @@ ux0:data/yugioh_link/
 
 ## Changelog
 
+### v.1.1
+
+- Fixed a bug causing link summons to virtually softlock the game.
+- Greatly reduced loading times for battles (up to 80% faster now).
+- Improved loading times for card images (should make pop-in in the Deck Build view less intense).
+
 ### v.1.0
 
 - Initial release.
