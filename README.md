@@ -44,6 +44,10 @@ ux0:data/yugioh_link/
 
 ## Changelog
 
+### v.1.1.1
+
+- Fixed a 31 seconds freeze when an Exodia summoning took place.
+
 ### v.1.1
 
 - Fixed a bug causing link summons to virtually softlock the game.
